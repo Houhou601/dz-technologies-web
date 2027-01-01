@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="{{ 'ar' if language == 'ar' else 'fr' }}" dir="{{ 'rtl' if language == 'ar' else 'ltr' }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DZ Technologies - Innovation, intelligence artificielle et solutions numériques.">
+    <title>DZ Technologies | Innovation & Technologie</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="/" class="logo">
+    <span class="logo-icon">
+        <span class="logo-d">D</span><span class="logo-z">Z</span>
+    </span>
+    <span class="logo-name">
+        DZ TECHNOLOGIES
+        <small>INNOVATION • TECHNOLOGY • FUTURE</small>
+    </span>
+</a>
+
+    <nav class="navigation" id="navigation">
+        {% if language == 'fr' %}
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#domaines">Nos domaines</a>
+            <a href="#contact">Contact</a>
+        {% else %}
+            <a href="#accueil">الرئيسية</a>
+            <a href="#apropos">من نحن</a>
+            <a href="#domaines">مجالاتنا</a>
+            <a href="#contact">اتصل بنا</a>
+        {% endif %}
+    </nav>
+
+    <div class="language-switch">
+        <a href="/?lang=fr" class="{{ 'active' if language == 'fr' else '' }}">FR</a>
+        <span>|</span>
+        <a href="/?lang=ar" class="{{ 'active' if language == 'ar' else '' }}">AR</a>
+    </div>
+
+    <button class="menu-button" id="menuButton" aria-label="Menu">☰</button>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            {% if language == 'fr' %}
+                TECHNOLOGIE • INNOVATION • AVENIR
+            {% else %}
+                التكنولوجيا • الابتكار • المستقبل
+            {% endif %}
+        </span>
+
+        {% if language == 'fr' %}
+
+            <h1>
+                L'innovation<br>
+                construit <span>l'avenir.</span>
+            </h1>
+
+            <p>
+                Nous explorons les possibilités de la technologie
+                pour imaginer et développer les solutions numériques
+                de demain.
+            </p>
+
+            <a href="#domaines" class="primary-button">
+                Découvrir notre vision →
+            </a>
+
+        {% else %}
+
+            <h1>
+                الابتكار<br>
+                <span>يصنع المستقبل.</span>
+            </h1>
+
+            <p>
+                نستكشف إمكانيات التكنولوجيا لتصميم وتطوير
+                الحلول الرقمية لمستقبل أفضل.
+            </p>
+
+            <a href="#domaines" class="primary-button">
+                اكتشف رؤيتنا ←
+            </a>
+
+        {% endif %}
+
+        <div class="hero-signature">
+            <span class="signature-line"></span>
+            {% if language == 'fr' %}
+                Une ambition technologique algérienne.
+            {% else %}
+                طموح تكنولوجي جزائري.
+            {% endif %}
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="visual-glow"></div>
+        <div class="visual-grid"></div>
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="central-logo">
+            <span>DZ</span>
+            <small>TECHNOLOGIES</small>
+        </div>
+
+        <div class="visual-point point-one"></div>
+        <div class="visual-point point-two"></div>
+        <div class="visual-point point-three"></div>
+
+    </div>
+
+</section>
+
+<section class="about section" id="apropos">
+
+    <div class="section-heading">
+
+        <span class="eyebrow">DZ TECHNOLOGIES</span>
+
+        {% if language == 'fr' %}
+
+            <h2>
+                Imaginer aujourd'hui<br>
+                les solutions de demain.
+            </h2>
+
+            <p>
+                DZ Technologies est un projet entrepreneurial
+                algérien en construction, porté par une ambition :
+                explorer les nouvelles technologies et concevoir
+                des solutions utiles aux professionnels et aux entreprises.
+            </p>
+
+        {% else %}
+
+            <h2>
+                نبتكر اليوم<br>
+                حلول الغد.
+            </h2>
+
+            <p>
+                ديزاد تكنولوجيز مشروع ريادي جزائري قيد التطوير،
+                يهدف إلى استكشاف التقنيات الحديثة وتصميم حلول
+                مفيدة للمهنيين والمؤسسات.
+            </p>
+
+        {% endif %}
+
+    </div>
+
+</section>
+
+<section class="vision section" id="vision">
+
+    <div class="section-heading">
+        <span class="eyebrow">
+            {% if language == 'fr' %}NOTRE VISION{% else %}رؤيتنا{% endif %}
+        </span>
+
+        <h2>
+            {% if language == 'fr' %}
+                Une vision tournée vers l'avenir.
+            {% else %}
+                رؤية تتطلع نحو المستقبل.
+            {% endif %}
+        </h2>
+
+        <p>
+            {% if language == 'fr' %}
+                Construire progressivement une entreprise technologique
+                fondée sur des valeurs fortes et une ambition internationale.
+            {% else %}
+                بناء مؤسسة تكنولوجية تدريجياً، تقوم على قيم راسخة
+                وطموح دولي.
+            {% endif %}
+        </p>
+    </div>
+
+    <div class="vision-grid">
+
+        <article class="vision-card">
+            <span class="vision-number">01</span>
+            <h3>
+                {% if language == 'fr' %}Innovation{% else %}الابتكار{% endif %}
+            </h3>
+            <p>
+                {% if language == 'fr' %}
+                    Explorer les nouvelles technologies et imaginer
+                    des solutions créatives.
+                {% else %}
+                    استكشاف التقنيات الحديثة وابتكار حلول إبداعية.
+                {% endif %}
+            </p>
+        </article>
+
+        <article class="vision-card">
+            <span class="vision-number">02</span>
+            <h3>
+                {% if language == 'fr' %}Excellence{% else %}التميز{% endif %}
+            </h3>
+            <p>
+                {% if language == 'fr' %}
+                    Placer la qualité, la fiabilité et le sérieux
+                    au cœur de chaque réalisation.
+                {% else %}
+                    جعل الجودة والموثوقية والجدية أساس كل إنجاز.
+                {% endif %}
+            </p>
+        </article>
+
+        <article class="vision-card">
+            <span class="vision-number">03</span>
+            <h3>
+                {% if language == 'fr' %}Ambition internationale{% else %}طموح دولي{% endif %}
+            </h3>
+            <p>
+                {% if language == 'fr' %}
+                    Développer une vision ouverte sur les marchés
+                    et les opportunités internationales.
+                {% else %}
+                    تطوير رؤية منفتحة على الأسواق والفرص الدولية.
+                {% endif %}
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="domains section" id="domaines">
+
+    <div class="section-heading">
+
+        <span class="eyebrow">
+            {% if language == 'fr' %}EXPLORATION{% else %}مجالات الاستكشاف{% endif %}
+        </span>
+
+        <h2>
+            {% if language == 'fr' %}
+                Nos domaines technologiques
+            {% else %}
+                مجالاتنا التكنولوجية
+            {% endif %}
+        </h2>
+
+    </div>
+
+    <div class="domain-grid">
+
+        <article class="domain-card">
+            <div class="card-icon">AI</div>
+            <h3>
+                {% if language == 'fr' %}Intelligence artificielle{% else %}الذكاء الاصطناعي{% endif %}
+            </h3>
+            <p>
+                {% if language == 'fr' %}
+                    Exploration et développement de solutions intelligentes.
+                {% else %}
+                    استكشاف وتطوير الحلول الذكية.
+                {% endif %}
+            </p>
+        </article>
+
+        <article class="domain-card">
+            <div class="card-icon">DB</div>
+            <h3>
+                {% if language == 'fr' %}Données et analyse{% else %}البيانات والتحليل{% endif %}
+            </h3>
+            <p>
+                {% if language == 'fr' %}
+                    Collecte, traitement et valorisation des données.
+                {% else %}
+                    جمع البيانات ومعالجتها والاستفادة منها.
+                {% endif %}
+            </p>
+        </article>
+
+        <article class="domain-card">
+            <div class="card-icon">DEV</div>
+            <h3>
+                {% if language == 'fr' %}Développement logiciel{% else %}تطوير البرمجيات{% endif %}
+            </h3>
+            <p>
+                {% if language == 'fr' %}
+                    Conception de logiciels et d'applications professionnelles.
+                {% else %}
+                    تصميم البرمجيات والتطبيقات المهنية.
+                {% endif %}
+            </p>
+        </article>
+
+        <article class="domain-card">
+            <div class="card-icon">FIN</div>
+            <h3>
+                {% if language == 'fr' %}Technologies financières{% else %}التكنولوجيا المالية{% endif %}
+            </h3>
+            <p>
+                {% if language == 'fr' %}
+                    Exploration des technologies d'analyse financière.
+                {% else %}
+                    استكشاف تقنيات التحليل المالي.
+                {% endif %}
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+
+<section class="contact section" id="contact">
+
+    <span class="eyebrow">DZ TECHNOLOGIES</span>
+
+    <h2>
+        {% if language == 'fr' %}
+            Construisons l'avenir ensemble.
+        {% else %}
+            لنبنِ المستقبل معاً.
+        {% endif %}
+    </h2>
+
+    <p>
+        {% if language == 'fr' %}
+            Vous avez un projet, une idée ou une opportunité
+            de collaboration ? Notre équipe est à votre écoute.
+        {% else %}
+            هل لديكم مشروع أو فكرة أو فرصة للتعاون؟
+            فريقنا مستعد للاستماع إليكم.
+        {% endif %}
+    </p>
+
+    <a href="mailto:contact@dztechnologies.dz" class="primary-button">
+        {% if language == 'fr' %}
+            Parlons de votre projet
+        {% else %}
+            لنتحدث عن مشروعكم
+        {% endif %}
+    </a>
+
+    <p class="small-note">
+        {% if language == 'fr' %}
+            Nous contacter : contact@dztechnologies.dz
+        {% else %}
+            للتواصل: contact@dztechnologies.dz
+        {% endif %}
+    </p>
+
+</section>
+
+</section>
+
+</main>
+
+<footer class="footer">
+
+    <a href="/" class="footer-logo">DZ TECHNOLOGIES</a>
+
+    <p>
+        © 2027 DZ Technologies —
+        {% if language == 'fr' %}
+            Projet entrepreneurial en construction
+        {% else %}
+            مشروع ريادي قيد التطوير
+        {% endif %}
+    </p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>
